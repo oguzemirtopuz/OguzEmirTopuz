@@ -18,7 +18,7 @@
 
 [![Steam Listed](https://img.shields.io/badge/Steam-Cropocalypse_Listed-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/4259600/Cropocalypse/)
 [![Live SaaS](https://img.shields.io/badge/Live_SaaS-2_Deployed-46e3b7?style=for-the-badge&logo=render&logoColor=white)](https://vocalcleaner.onrender.com/)
-[![Open Source](https://img.shields.io/badge/Open--Source_Projects-15-00C8FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oguzemirtopuz?tab=repositories)
+[![Open Source](https://img.shields.io/badge/Open--Source_Projects-16-00C8FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oguzemirtopuz?tab=repositories)
 [![Age](https://img.shields.io/badge/Age-15-FF6B6B?style=for-the-badge&logoColor=white)](https://oguzemirtopuz.github.io/)
 
 </div>
@@ -137,6 +137,7 @@ A complete creator pipeline — from virality analysis to rendered output, fully
 | **[ViralCut Pro](https://github.com/oguzemirtopuz/ViralCut)** | Zero-reencoding video trimmer — instant cuts via FFmpeg stream-copy and async byte streaming |
 | **[AutoCutter](https://github.com/oguzemirtopuz/AutoCutter)** | AI multi-track silence remover with energy-based clip classification — Silero VAD, dual-mode (Marker/Auto-Delete), separated marker EDL system, DaVinci Resolve integration |
 | **[VocalCleaner](https://vocalcleaner.onrender.com/) 🌐** | Dual-engine AI audio mastering — CleanVoice de-noise → Auphonic broadcast pipeline, **live on Render** |
+| **[MedalLite](https://github.com/oguzemirtopuz/MedalLite-)** | Lightweight Windows game & desktop clip recorder — .NET 9 WPF + zero-copy FFmpeg NVENC (`ddagrab` + `h264_nvenc`), dual audio mixing, screenshots, dark gallery |
 
 ---
 
