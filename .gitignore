@@ -1,0 +1,6 @@
+# Gizli ve yerel yapay zeka dosyalari
+GEMINI.md
+gemini.md
+.env
+.env.*
+!.env.example
